@@ -299,8 +299,8 @@ const Navbar = () => {
 
       {/* Right Side Actions */}
       <div className="flex items-center space-x-8">
-        <NavigationMenu>
-          <NavigationMenuItem>
+        <NavigationMenu viewport={false}>
+          <NavigationMenuItem className="list-none">
             <NavigationMenuTrigger className="p-2 border border-white rounded-full hover:bg-white/10">
               <Phone size={16} />
             </NavigationMenuTrigger>
