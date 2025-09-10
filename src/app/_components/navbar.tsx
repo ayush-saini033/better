@@ -309,7 +309,7 @@ const Navbar = () => {
             </NavigationMenuContent>
           </NavigationMenuItem>
         </NavigationMenu>
-        <Link href="#" className="hover:underline">
+        <Link href="#" className="hover:underline hidden lg:block">
           Sign in
         </Link>
         <button onClick={() => router.push("/start")} className="bg-[#00E676] text-black font-medium px-4 py-2 rounded-full hover:opacity-90">
